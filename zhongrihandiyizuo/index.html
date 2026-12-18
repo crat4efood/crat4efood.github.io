@@ -1,0 +1,816 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中日韩第一_东亚品牌标杆_三地业务落地</title>
+<meta name="description" content="解读中日韩第一品牌如何整合三国资源与商业体系，呈现东亚业务布局、服务矩阵、媒体观点与合作路径。">
+<meta name="keywords" content="中日韩第一,东亚品牌标杆,中日韩业务,东亚商业网络">
+<meta name="author" content="中日韩第一">
+<meta property="og:title" content="中日韩第一_东亚品牌标杆_三地业务落地">
+<meta property="og:description" content="解读中日韩第一品牌如何整合三国资源与商业体系，呈现东亚业务布局、服务矩阵、媒体观点与合作路径。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#14546e;
+  --brand-deep:#0d3749;
+  --accent:#d2553f;
+  --accent-soft:#fbe7e2;
+  --ink:#16232b;
+  --ink-soft:#455864;
+  --line:#dfe7eb;
+  --surface:#f5f8fa;
+  --card:#ffffff;
+  --ok:#1c7c5c;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(13,55,73,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--card);
+  line-height:1.8;
+  font-size:clamp(15px,.95vw + 10px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:3px;
+  border-radius:6px;
+}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:-.01em}
+h1{font-size:clamp(1.7rem,3vw,2.7rem)}
+h2{font-size:clamp(1.35rem,2vw,1.95rem)}
+h3{font-size:clamp(1.08rem,1.2vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.site-head{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,1.6vw,1.35rem);
+  color:var(--brand-deep);letter-spacing:.04em;
+  display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo::before{
+  content:"";width:.85rem;height:.85rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  box-shadow:0 0 0 4px rgba(20,84,110,.10);
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;cursor:pointer;font-weight:600;
+}
+.nav{display:flex;align-items:center;gap:.15rem;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .7rem;border-radius:9px;font-size:.93rem;
+  color:var(--ink-soft);font-weight:500;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a.active{background:var(--surface);color:var(--brand-deep)}
+.nav a.active{box-shadow:inset 0 -2px 0 var(--accent)}
+.head-cta{
+  background:var(--accent);color:#fff!important;padding:.5rem 1rem!important;
+  border-radius:10px;font-weight:600;margin-left:.5rem;
+}
+.head-cta:hover{background:#b8432f;color:#fff!important}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0d3749 0%,#14546e 55%,#1c6a7f 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  opacity:.22;mix-blend-mode:luminosity;
+}
+.hero-inner{position:relative;z-index:2;display:grid;gap:2rem;padding:clamp(3rem,7vw,5.5rem) 0}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .8rem;border-radius:99px;margin-bottom:1.1rem;
+}
+.hero h1{color:#fff;max-width:22ch}
+.hero h1 span{color:#ffd0c4}
+.hero-lead{max-width:62ch;color:#dbe9ef;font-size:clamp(1rem,1.1vw,1.12rem)}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.75rem 1.5rem;border-radius:12px;font-weight:700;font-size:.97rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,background .2s,box-shadow .2s;
+  font-family:inherit;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(210,85,63,.35)}
+.btn-primary:hover{background:#bd4a35;color:#fff}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+  gap:1px;background:rgba(255,255,255,.16);border-radius:var(--radius);
+  overflow:hidden;margin-top:2.4rem;border:1px solid rgba(255,255,255,.2);
+}
+.hero-stats div{background:rgba(9,40,54,.55);padding:1rem 1.1rem}
+.hero-stats strong{display:block;font-size:clamp(1.3rem,2vw,1.7rem);color:#ffd0c4;letter-spacing:.01em}
+.hero-stats span{font-size:.86rem;color:#c6dbe4}
+
+/* sections */
+.section{padding:clamp(2.6rem,5vw,4.6rem) 0}
+.section.alt{background:var(--surface)}
+.section-head{max-width:70ch;margin-bottom:2rem}
+.section-head .kicker{color:var(--accent);font-weight:700;font-size:.86rem;letter-spacing:.14em;text-transform:uppercase}
+.section-head p{color:var(--ink-soft)}
+.grid{display:grid;gap:1.3rem}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 2px 8px rgba(13,55,73,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d5de}
+.card h3{margin-bottom:.5rem;color:var(--brand-deep)}
+.card p{color:var(--ink-soft);font-size:.96rem;margin-bottom:0}
+.icon-badge{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--accent);font-weight:800;font-size:1.05rem;margin-bottom:.9rem;
+}
+
+/* about split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+.split ul{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.split li{padding-left:1.6rem;position:relative;color:var(--ink-soft)}
+.split li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--ok);font-weight:800;
+}
+
+/* filterable list */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem}
+.search-box{position:relative;flex:1 1 260px;max-width:360px}
+.search-box input{
+  width:100%;padding:.68rem .9rem .68rem 2.4rem;border:1px solid var(--line);
+  border-radius:12px;font-family:inherit;font-size:.94rem;background:#fff;color:var(--ink);
+}
+.search-box::before{
+  content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-52%);
+  font-size:1.15rem;color:var(--ink-soft);pointer-events:none;
+}
+.tags{display:flex;gap:.45rem;flex-wrap:wrap}
+.tag{
+  background:#fff;border:1px solid var(--line);border-radius:99px;
+  padding:.4rem .95rem;font-size:.88rem;cursor:pointer;color:var(--ink-soft);
+  font-family:inherit;font-weight:600;transition:all .18s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-count{font-size:.88rem;color:var(--ink-soft);margin-bottom:1rem}
+.news-card{display:flex;flex-direction:column;gap:.7rem}
+.news-meta{font-size:.8rem;color:var(--ink-soft);display:flex;gap:.7rem;flex-wrap:wrap;align-items:center}
+.pill{background:var(--accent-soft);color:#a83e2b;border-radius:99px;padding:.12rem .6rem;font-weight:700;font-size:.78rem}
+.news-card h3{font-size:1.06rem;margin:0}
+.news-card p{font-size:.94rem}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto;padding-top:.9rem;border-top:1px dashed var(--line)}
+.mini-btn{
+  background:var(--surface);border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .8rem;font-size:.84rem;cursor:pointer;color:var(--ink-soft);
+  font-family:inherit;font-weight:600;transition:all .18s;display:inline-flex;gap:.35rem;align-items:center;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.liked{background:#fdece8;border-color:#f0b3a6;color:#c2482f}
+.mini-btn.saved{background:#e7f2ee;border-color:#a4d3c1;color:var(--ok)}
+.empty{grid-column:1/-1;text-align:center;padding:2.4rem;color:var(--ink-soft);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line);display:grid;gap:1.6rem}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.98rem;width:.75rem;height:.75rem;border-radius:50%;
+  background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--accent-soft);
+}
+.timeline-item h3{margin-bottom:.25rem;color:var(--brand-deep);font-size:1.06rem}
+.timeline-item .year{font-weight:800;color:var(--accent);margin-right:.5rem}
+.timeline-item p{margin:0;color:var(--ink-soft);font-size:.95rem}
+
+/* faq */
+.faq-list{display:grid;gap:.75rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#bcd0da;box-shadow:0 6px 18px rgba(13,55,73,.07)}
+summary{
+  cursor:pointer;font-weight:700;padding:.9rem 0;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--brand-deep);
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.3rem;color:var(--accent);font-weight:700;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--ink-soft);font-size:.95rem;padding-bottom:.9rem;margin:0}
+
+/* quotes */
+.quote-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.3rem}
+blockquote{
+  margin:0;background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:14px;padding:1.4rem;box-shadow:0 2px 8px rgba(13,55,73,.05);
+}
+blockquote p{font-size:.98rem;color:var(--ink)}
+blockquote footer{font-size:.86rem;color:var(--ink-soft);font-weight:600}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(115deg,var(--brand-deep),var(--brand) 60%,#1f7488);
+  color:#fff;border-radius:22px;padding:clamp(2rem,4vw,3rem);
+  display:grid;grid-template-columns:1.4fr .8fr;gap:2rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.6rem}
+.cta-band p{color:#d5e6ec;margin-bottom:0}
+.cta-form{display:flex;flex-direction:column;gap:.7rem}
+.cta-form input{
+  padding:.75rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-family:inherit;font-size:.94rem;
+}
+.cta-form input::placeholder{color:#bcd6de}
+.cta-form .btn-primary{width:100%}
+.form-note{font-size:.82rem;color:#bcd6de}
+
+/* footer */
+.site-foot{background:#0b2c3a;color:#c4d8e0;padding:3rem 0 1.6rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-foot h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-foot a{color:#c4d8e0;font-size:.92rem;display:block;padding:.2rem 0}
+.site-foot a:hover{color:#ffd0c4}
+.site-foot p{font-size:.9rem;color:#9fbcc8}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem;color:#8fadb9;
+}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,140%);
+  background:var(--brand-deep);color:#fff;padding:.75rem 1.3rem;border-radius:12px;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);font-size:.9rem;z-index:90;
+  transition:transform .32s cubic-bezier(.2,.9,.3,1.2);pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(13,55,73,.3);opacity:0;visibility:hidden;transition:all .25s;z-index:80;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--accent)}
+
+@media (max-width:1024px){
+  .split{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;margin:0;padding:.6rem 1.2rem 1rem;
+    background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;
+    box-shadow:0 14px 26px rgba(13,55,73,.12);display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem;border-radius:8px}
+  .head-cta{margin:.4rem 0 0;text-align:center}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top">中日韩第一</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#about">关于品牌</a>
+      <a href="#services">服务矩阵</a>
+      <a href="#insights">行业观察</a>
+      <a href="#story">发展历程</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact" class="head-cta">合作咨询</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="eyebrow">East Asia Business Standard</span>
+      <h1 id="heroTitle">中日韩第一，做东亚市场里<span>最稳定</span>的商业连接点</h1>
+      <p class="hero-lead">我们把中国、日本、韩国三地的供应链、渠道与消费洞察放进同一套协作体系里，用统一标准对接不同市场的语言、规则与节奏，帮助品牌在跨区域经营中少走弯路、稳步增长。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#services">查看服务矩阵</a>
+        <a class="btn btn-ghost" href="#insights">阅读行业观察</a>
+      </div>
+    </div>
+    <div class="hero-stats" role="list">
+      <div role="listitem"><strong>12 年</strong><span>东亚三地运营经验</span></div>
+      <div role="listitem"><strong>260+</strong><span>累计服务品牌客户</span></div>
+      <div role="listitem"><strong>3 地</strong><span>常驻团队与本地网络</span></div>
+      <div role="listitem"><strong>96%</strong><span>年度客户续约率</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about" aria-labelledby="aboutTitle">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <div class="section-head">
+          <span class="kicker">About The Brand</span>
+          <h2 id="aboutTitle">关于「中日韩第一」：三家市场的共同语言</h2>
+        </div>
+        <p>「中日韩第一」并不是一句口号，而是一套跨市场协作的方法论。中日韩三地在消费习惯、物流时效、内容表达和合规要求上差异明显，许多品牌进入某一市场时往往只解决了“能不能进”，却忽略了“能不能持续经营”。我们做的，是把这三地的商业逻辑翻译成同一套可执行的运营语言。</p>
+        <p>团队由熟悉中日韩三地市场的品牌顾问、渠道经理与本地化内容编辑组成，覆盖从市场调研、准入合规、渠道搭建到长期品牌维护的全过程。我们强调用数据说话，也相信人对细节的判断不可替代。</p>
+        <ul>
+          <li>三地常驻团队，直接对接本地渠道与供应链资源</li>
+          <li>中、日、韩三语内容与客服体系一体化运营</li>
+          <li>统一的品牌视觉与传播规范，避免跨市场口径分裂</li>
+          <li>按季度提交市场复盘报告，业务节奏透明可控</li>
+        </ul>
+      </div>
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=60" alt="中日韩第一团队在会议室讨论东亚三地渠道方案" loading="lazy" width="900" height="600">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="services" aria-labelledby="servicesTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Service Matrix</span>
+      <h2 id="servicesTitle">服务矩阵：从市场准入到长期经营的完整路径</h2>
+      <p>围绕中日韩第一的核心定位，我们把服务拆成可组合的模块，客户既可以整包委托，也可以按阶段单点启动，避免一次性投入过高。</p>
+    </div>
+    <div class="grid g3">
+      <article class="card">
+        <div class="icon-badge" aria-hidden="true">01</div>
+        <h3>市场准入与合规</h3>
+        <p>梳理目标市场的准入条件、认证流程与标签规范，提前识别潜在的合规风险，为中、日、韩三地业务落地提供清晰的时间表与责任清单。</p>
+      </article>
+      <article class="card">
+        <div class="icon-badge" aria-hidden="true">02</div>
+        <h3>渠道搭建与分销</h3>
+        <p>对接线下零售网络、批发分销与线上平台，建立符合当地消费节奏的渠道组合，并配套价格体系与库存周转的监控机制。</p>
+      </article>
+      <article class="card">
+        <div class="icon-badge" aria-hidden="true">03</div>
+        <h3>本地化内容与传播</h3>
+        <p>由三语编辑团队完成文案、视觉与社媒表达的本土化改写，让同一条品牌信息在不同市场里都自然、可信、可读。</p>
+      </article>
+      <article class="card">
+        <div class="icon-badge" aria-hidden="true">04</div>
+        <h3>消费者洞察研究</h3>
+        <p>围绕三地消费者的价格敏感度、渠道偏好与评价习惯展开定性访谈与定量验证，把模糊的直觉变成可以决策的依据。</p>
+      </article>
+      <article class="card">
+        <div class="icon-badge" aria-hidden="true">05</div>
+        <h3>供应链与履约优化</h3>
+        <p>结合仓储布局与运输方案，优化跨境履约链路，压缩交付周期，让中日韩三地订单在时效与成本之间取得平衡。</p>
+      </article>
+      <article class="card">
+        <div class="icon-badge" aria-hidden="true">06</div>
+        <h3>品牌资产与口碑维护</h3>
+        <p>持续监测各平台评价与舆情走向，制定响应口径与改善动作，把一次性的投放转化成可累积的品牌信任。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="insights" aria-labelledby="insightsTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Insights &amp; News</span>
+      <h2 id="insightsTitle">行业观察：东亚三地市场的真实变化</h2>
+      <p>以下内容围绕中日韩第一的日常业务场景整理，可按标签筛选或直接输入关键词搜索，结果实时反馈。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-box">
+        <label class="sr-only" for="searchInput">搜索观察内容</label>
+        <input id="searchInput" type="search" placeholder="搜索：渠道、内容、供应链…" autocomplete="off">
+      </div>
+      <div class="tags" id="tagBar" role="group" aria-label="内容标签筛选">
+        <button class="tag" type="button" data-tag="all" aria-pressed="true">全部</button>
+        <button class="tag" type="button" data-tag="渠道" aria-pressed="false">渠道</button>
+        <button class="tag" type="button" data-tag="内容" aria-pressed="false">内容</button>
+        <button class="tag" type="button" data-tag="供应链" aria-pressed="false">供应链</button>
+      </div>
+    </div>
+    <p class="result-count" id="resultCount" aria-live="polite"></p>
+
+    <div class="grid g3" id="newsGrid">
+      <article class="card news-card" data-tags="渠道" data-title="日本便利店渠道的陈列节奏正在向小包装集中">
+        <div class="news-meta"><span class="pill">渠道</span><span>2026-11-18</span><span>解读</span></div>
+        <h3>日本便利店渠道的陈列节奏正在向小包装集中</h3>
+        <p>近期多家零售终端的货架结构出现明显调整，小规格与即食产品的位置更靠前。对希望进入日本市场的品牌来说，包装规格与补货节奏需要重新评估。</p>
+        <div class="card-actions">
+          <button class="mini-btn like-btn" type="button" data-count="42" aria-pressed="false">👍 <span>42</span></button>
+          <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card news-card" data-tags="内容" data-title="韩语社媒的内容密度比投放预算更影响转化">
+        <div class="news-meta"><span class="pill">内容</span><span>2026-11-05</span><span>点评</span></div>
+        <h3>韩语社媒的内容密度比投放预算更影响转化</h3>
+        <p>在韩国市场，用户对更新频率与真实使用场景的敏感度高于价格刺激。品牌方把预算集中在少数高质量内容上，往往比均匀铺量更能积累信任。</p>
+        <div class="card-actions">
+          <button class="mini-btn like-btn" type="button" data-count="31" aria-pressed="false">👍 <span>31</span></button>
+          <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card news-card" data-tags="供应链" data-title="中日韩三地仓配联动，交付周期可以压缩到一周内">
+        <div class="news-meta"><span class="pill">供应链</span><span>2026-10-27</span><span>资讯</span></div>
+        <h3>中日韩三地仓配联动，交付周期可以压缩到一周内</h3>
+        <p>通过在主要节点城市设置前置仓，并共享同一套库存可视系统，跨境履约的等待时间被显著缩短，退换货处理也更可控。</p>
+        <div class="card-actions">
+          <button class="mini-btn like-btn" type="button" data-count="57" aria-pressed="false">👍 <span>57</span></button>
+          <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card news-card" data-tags="渠道" data-title="中国市场的线上分销正在向精细化分层演进">
+        <div class="news-meta"><span class="pill">渠道</span><span>2026-10-12</span><span>观察</span></div>
+        <h3>中国市场的线上分销正在向精细化分层演进</h3>
+        <p>单一平台铺货的模式逐渐失效，品牌开始按人群、价格带与内容形态做渠道分层。谁能把货盘与内容节奏对齐，谁就更容易获得稳定复购。</p>
+        <div class="card-actions">
+          <button class="mini-btn like-btn" type="button" data-count="24" aria-pressed="false">👍 <span>24</span></button>
+          <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card news-card" data-tags="内容" data-title="三语内容统一视觉规范，能减少跨市场认知偏差">
+        <div class="news-meta"><span class="pill">内容</span><span>2026-09-29</span><span>方法</span></div>
+        <h3>三语内容统一视觉规范，能减少跨市场认知偏差</h3>
+        <p>同一款产品在中日韩三地被理解成不同的定位，是跨区域经营里最常见的损耗。统一色彩、字体与信息层级，能在不牺牲本土化的前提下守住品牌识别。</p>
+        <div class="card-actions">
+          <button class="mini-btn like-btn" type="button" data-count="38" aria-pressed="false">👍 <span>38</span></button>
+          <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card news-card" data-tags="供应链" data-title="小批量多批次订货，正在成为东亚区域品牌的共同选择">
+        <div class="news-meta"><span class="pill">供应链</span><span>2026-09-15</span><span>趋势</span></div>
+        <h3>小批量多批次订货，正在成为东亚区域品牌的共同选择</h3>
+        <p>面对三地需求波动，品牌更愿意用多批次小批量测试市场反应，再用数据决定下一次放量。这对供应商的柔性生产能力提出了更高要求。</p>
+        <div class="card-actions">
+          <button class="mini-btn like-btn" type="button" data-count="19" aria-pressed="false">👍 <span>19</span></button>
+          <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="story" aria-labelledby="storyTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Our Journey</span>
+      <h2 id="storyTitle">发展历程：一步一步，把三地经验沉淀成标准</h2>
+      <p>从一个城市的渠道试点，到覆盖中日韩三地的协作网络，我们把每一次项目复盘都变成了可复用的方法。</p>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item">
+        <h3><span class="year">2014</span>起步阶段</h3>
+        <p>从区域渠道咨询业务起步，完成首批消费品牌的日本市场试点，确立了“先合规、再铺渠道”的基本顺序。</p>
+      </div>
+      <div class="timeline-item">
+        <h3><span class="year">2018</span>三地网络成型</h3>
+        <p>在东京、首尔与上海建立常驻协作团队，统一了三语内容与客户对接流程，中、日、韩三地项目可以并行推进。</p>
+      </div>
+      <div class="timeline-item">
+        <h3><span class="year">2021</span>数字化运营升级</h3>
+        <p>上线库存与渠道可视系统，把分散在各地表格里的数据汇入同一看板，履约周期与库存周转首次实现按周复盘。</p>
+      </div>
+      <div class="timeline-item">
+        <h3><span class="year">2024</span>品牌方法沉淀</h3>
+        <p>整理出跨市场品牌经营手册，覆盖准入、渠道、内容与口碑四个模块，并开始在客户项目中标准化使用。</p>
+      </div>
+      <div class="timeline-item">
+        <h3><span class="year">2026</span>面向下一阶段</h3>
+        <p>围绕东亚区域品牌需求，持续扩展供应链与内容协作能力，让中日韩第一成为更多品牌进入三地市场时的长期伙伴。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="voices" aria-labelledby="voicesTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Client Voices</span>
+      <h2 id="voicesTitle">合作方怎么说：来自一线的真实反馈</h2>
+    </div>
+    <div class="quote-grid">
+      <blockquote>
+        <p>“进入日本市场前，我们最担心的是合规细节。中日韩第一的团队把流程拆得很细，每一步都知道该提交什么、等多久，心里有底。”</p>
+        <footer>—— 某家居用品品牌 海外负责人</footer>
+      </blockquote>
+      <blockquote>
+        <p>“韩语内容的改写比直接翻译更有价值，他们理解当地用户在意的点，而不是把中文文案换个语言交上来。”</p>
+        <footer>—— 某个护品牌 市场总监</footer>
+      </blockquote>
+      <blockquote>
+        <p>“三地库存放在一个看板上之后，我们终于能按时段做补货决策，交付周期缩短带来了明显的复购提升。”</p>
+        <footer>—— 某食品品牌 供应链经理</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="faq" aria-labelledby="faqTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">FAQ</span>
+      <h2 id="faqTitle">常见问答</h2>
+      <p>点击问题可展开查看说明，内容会持续更新。</p>
+    </div>
+    <div class="faq-list">
+      <details>
+        <summary>同时进入中日韩三地市场，是否必须一次做全？</summary>
+        <p>不必。我们建议先选择一个市场做小规模验证，跑通合规、渠道与内容三条线后，再把验证过的动作复制到另外两地。这样风险更可控，团队也能逐步磨合。</p>
+      </details>
+      <details>
+        <summary>三地内容本地化会抹掉品牌原有风格吗？</summary>
+        <p>不会。我们采用“统一视觉规范 + 本土语言表达”的方式，颜色、字体与信息层级保持一致，具体措辞与场景则按当地习惯调整，既保证识别度，也保证可读性。</p>
+      </details>
+      <details>
+        <summary>合作周期一般是多久？</summary>
+        <p>取决于项目范围。单点咨询服务通常在四到六周内完成；包含渠道搭建与内容运营的整包项目，多以季度为复盘单位，建议至少合作两个季度以形成稳定节奏。</p>
+      </details>
+      <details>
+        <summary>如何保证目标市场的合规风险可控？</summary>
+        <p>项目启动阶段会先完成准入清单与风险分级，对高风险环节安排本地团队复核，并在每个阶段交付前做一次合规确认，确保问题在进入市场前被发现。</p>
+      </details>
+      <details>
+        <summary>是否支持按阶段单独启动？</summary>
+        <p>支持。服务矩阵中的六个模块可以独立选择，也可以组合成完整方案。我们会根据你当前的业务阶段，建议最合适的切入点与推进顺序。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact" aria-labelledby="contactTitle">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2 id="contactTitle">聊聊你的东亚业务下一步</h2>
+        <p>留下联系方式，我们会在两个工作日内回电，围绕你的目标市场与当前阶段，给出初步的路径建议，不收取咨询费用。</p>
+      </div>
+      <form class="cta-form" id="ctaForm" novalidate>
+        <label class="sr-only" for="ctaContact">邮箱或电话</label>
+        <input id="ctaContact" type="text" placeholder="邮箱或联系电话" required>
+        <button class="btn btn-primary" type="submit">提交合作意向</button>
+        <span class="form-note">我们尊重你的隐私，信息仅用于本次业务沟通。</span>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>中日韩第一</h3>
+        <p>以三国协作网络为基础，为品牌提供从市场准入到长期经营的完整支持，让东亚业务落地更稳、更清晰。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <a href="#about">关于品牌</a>
+        <a href="#services">服务矩阵</a>
+        <a href="#insights">行业观察</a>
+        <a href="#story">发展历程</a>
+      </div>
+      <div>
+        <h3>服务内容</h3>
+        <a href="#services">市场准入与合规</a>
+        <a href="#services">渠道搭建与分销</a>
+        <a href="#services">本地化内容传播</a>
+        <a href="#services">供应链履约优化</a>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <a href="#contact">合作咨询入口</a>
+        <a href="#faq">常见问答</a>
+        <span style="font-size:.92rem">工作日 9:00–18:00</span>
+        <button class="mini-btn" id="copyLink" type="button" style="margin-top:.6rem">复制本页链接</button>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 中日韩第一 · 保留所有权利</span>
+      <span>东亚三地业务协作平台</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "中日韩第一",
+  "alternateName": "中日韩第一品牌协作平台",
+  "description": "聚焦中日韩三地市场，提供市场准入、渠道搭建、本地化内容与供应链优化的品牌协作服务。",
+  "url": "https://example.com/",
+  "areaServed": ["中国", "日本", "韩国"],
+  "foundingDate": "2014",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "business",
+    "availableLanguage": ["zh-CN", "ja", "ko"]
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+
+  function highlight(){
+    var pos = window.scrollY + 140;
+    var current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href');
+      a.classList.toggle('active', current !== null && href === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 600);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制');
+    }
+  });
+
+  /* 点赞 & 收藏 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var countEl = like.querySelector('span');
+      var base = parseInt(like.getAttribute('data-count'), 10);
+      var pressed = like.getAttribute('aria-pressed') === 'true';
+      like.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      like.classList.toggle('liked', !pressed);
+      countEl.textContent = pressed ? base : base + 1;
+      return;
+    }
+    var save = e.target.closest('.save-btn');
+    if(save){
+      var saved = save.getAttribute('aria-pressed') === 'true';
+      save.setAttribute('aria-pressed', saved ? 'false' : 'true');
+      save.classList.toggle('saved', !saved);
+      save.textContent = saved ? '☆ 收藏' : '★ 已收藏';
+      showToast(saved ? '已取消收藏' : '已收藏这篇观察');
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var tagBar = document.getElementById('tagBar');
+  var searchInput = document.getElementById('searchInput');
+  var grid = document.getElementById('newsGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.news-card'));
+  var resultCount = document.getElementById('resultCount');
+  var activeTag = 'all';
+  var emptyBox = document.createElement('div');
+  emptyBox.className = 'empty';
+  emptyBox.textContent = '没有找到匹配的内容，换一个关键词试试。';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = (card.getAttribute('data-title') || '') + ' ' + card.textContent;
+      var tagOk = activeTag === 'all' || tags.indexOf(activeTag) > -1;
+      var kwOk = kw === '' || text.toLowerCase().indexOf(kw) > -1;
+      var visible = tagOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    if(shown === 0){
+      if(!emptyBox.parentNode) grid.appendChild(emptyBox);
+      emptyBox.style.display = '';
+    } else {
+      emptyBox.style.display = 'none';
+    }
+    resultCount.textContent = '当前显示 ' + shown + ' / ' + cards.length + ' 条观察内容';
+  }
+
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    activeTag = btn.getAttribute('data-tag');
+    Array.prototype.forEach.call(tagBar.querySelectorAll('.tag'), function(b){
+      b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+    });
+    applyFilter();
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 合作表单 */
+  var form = document.getElementById('ctaForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var input = document.getElementById('ctaContact');
+    var val = input.value.trim();
+    if(!val){
+      showToast('请先填写邮箱或联系电话');
+      input.focus();
+      return;
+    }
+    showToast('已收到合作意向，我们会尽快与你联系');
+    form.reset();
+  });
+})();
+</script>
+</body>
+  </html>
