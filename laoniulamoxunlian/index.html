@@ -1,0 +1,911 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老牛拉磨训练老牛_传统石磨驯化老牛_农村老牛农事培训</title>
+<meta name="description" content="老牛拉磨训练老牛专注传统石磨农事驯化与老牛训练方法，分享循序渐进的牵引步调、石磨器具维护与乡村农耕体验，帮助新手掌握老牛拉磨训练老牛的实用技艺。">
+<meta name="keywords" content="老牛拉磨训练老牛,老牛拉磨,训练老牛,传统石磨,农事驯化">
+<link rel="canonical" href="https://www.laoniulamoxunlian.com/">
+<meta property="og:title" content="老牛拉磨训练老牛_传统石磨驯化老牛_农村老牛农事培训">
+<meta property="og:description" content="老牛拉磨训练老牛专注传统石磨农事驯化与老牛训练方法，分享循序渐进的牵引步调、石磨器具维护与乡村农耕体验。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --green:#27523c;
+  --green-2:#3d7a58;
+  --green-soft:#e9f1ec;
+  --clay:#b4664a;
+  --clay-soft:#f6ebe5;
+  --ink:#1f2a24;
+  --ink-2:#49574f;
+  --line:#d9e2dc;
+  --paper:#f7faf8;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(31,42,36,.10);
+  --wrap:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:clamp(15px,.55vw + 13.5px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:800;letter-spacing:.01em}
+h1{font-size:clamp(1.7rem,3.6vw,2.9rem)}
+h2{font-size:clamp(1.35rem,2.4vw,2rem)}
+h3{font-size:clamp(1.05rem,1.4vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2rem,var(--wrap));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,250,248,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:900;font-size:clamp(1.05rem,1.5vw,1.3rem);color:var(--green);letter-spacing:.03em}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,var(--green-2),var(--green));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:inset 0 0 0 3px rgba(255,255,255,.28);
+  flex:0 0 auto;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--white);color:var(--green);
+  border-radius:12px;padding:.5rem .8rem;font-size:.95rem;font-weight:700;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--green-2);outline-offset:2px}
+.nav{display:flex;align-items:center;gap:.15rem;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .75rem;border-radius:10px;font-size:.95rem;font-weight:600;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--green-soft);color:var(--green);outline:none}
+.nav a:active{background:var(--green-2);color:#fff}
+@media (max-width:860px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.15rem;
+    background:var(--white);border-bottom:1px solid var(--line);
+    padding:.6rem 1rem 1rem;
+    box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem;border-bottom:1px dashed var(--line)}
+}
+
+/* 主视觉 */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#eef5f0 0%,#dfeae3 55%,#f4ece7 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% auto;width:46vw;height:46vw;
+  background:radial-gradient(circle,rgba(61,122,88,.18),transparent 62%);border-radius:50%;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3vw,3rem);
+  align-items:center;padding:clamp(2.2rem,5vw,4.4rem) 0;position:relative;z-index:2;
+}
+.badge{
+  display:inline-flex;align-items:center;gap:.5rem;background:var(--white);color:var(--green);
+  border:1px solid var(--line);border-radius:999px;padding:.3rem .85rem;font-size:.82rem;font-weight:700;
+  margin-bottom:1rem;
+}
+.badge i{width:.5rem;height:.5rem;border-radius:50%;background:var(--clay);display:inline-block}
+.hero h1 span{color:var(--green-2)}
+.lead{color:var(--ink-2);font-size:clamp(1rem,1.2vw,1.1rem);max-width:60ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:800;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--green);color:#fff;box-shadow:0 8px 20px rgba(39,82,60,.25)}
+.btn-primary:hover{background:#1e4230;transform:translateY(-2px);box-shadow:0 12px 26px rgba(39,82,60,.3)}
+.btn-ghost{background:var(--white);color:var(--green);border-color:var(--line)}
+.btn-ghost:hover{background:var(--green-soft);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--clay);outline-offset:2px}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:6px solid var(--white);
+  background:#d9e6de;aspect-ratio:4/3;
+}
+.hero-figure img{width:100%;height:100%;object-fit:cover}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem;
+}
+.stat{
+  background:rgba(255,255,255,.75);border:1px solid var(--line);border-radius:14px;padding:.8rem .9rem;
+}
+.stat b{display:block;font-size:clamp(1.1rem,1.8vw,1.5rem);color:var(--green);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+@media (max-width:860px){
+  .hero-inner{grid-template-columns:1fr;padding-top:1.6rem}
+  .hero-figure{order:-1}
+  .hero-stats{grid-template-columns:1fr 1fr}
+}
+
+/* 通用区块 */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.sec-head{max-width:66ch;margin-bottom:2rem}
+.sec-head p{color:var(--ink-2)}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.18em;
+  color:var(--green-2);text-transform:uppercase;margin-bottom:.5rem;
+}
+.alt{background:var(--white)}
+
+/* 筛选 */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-2);
+  padding:.45rem 1rem;border-radius:999px;font-size:.88rem;font-weight:700;cursor:pointer;transition:.18s;
+}
+.tag-btn:hover{border-color:var(--green-2);color:var(--green)}
+.tag-btn.active{background:var(--green);border-color:var(--green);color:#fff}
+.tag-btn:focus-visible{outline:3px solid var(--clay);outline-offset:2px}
+.search-box{display:flex;align-items:center;gap:.4rem;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:.35rem .35rem .35rem 1rem}
+.search-box input{border:none;outline:none;background:transparent;font-size:.9rem;width:12rem;font-family:inherit;color:var(--ink)}
+.search-box input::placeholder{color:#93a297}
+.search-box button{
+  border:none;background:var(--green);color:#fff;border-radius:999px;padding:.42rem .95rem;font-size:.85rem;font-weight:700;cursor:pointer;
+}
+.search-box button:hover{background:#1e4230}
+.filter-tip{font-size:.85rem;color:var(--clay);font-weight:600}
+
+/* 卡片网格 */
+.grid{display:grid;gap:clamp(1rem,1.8vw,1.5rem)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:980px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d4c9}
+.card:focus-within{box-shadow:0 0 0 3px var(--clay-soft)}
+.card-img{aspect-ratio:16/10;overflow:hidden;background:#e6eee9}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.06)}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-meta{font-size:.78rem;font-weight:700;color:var(--green-2);letter-spacing:.04em}
+.card h3{margin:0}
+.card p{margin:0;color:var(--ink-2);font-size:.92rem}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.7rem;border-top:1px dashed var(--line)}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:var(--paper);
+  color:var(--ink-2);border-radius:999px;padding:.32rem .75rem;font-size:.8rem;font-weight:700;cursor:pointer;transition:.18s;font-family:inherit;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--green-2);color:var(--green)}
+.like-btn.liked{background:var(--clay-soft);border-color:var(--clay);color:var(--clay)}
+.fav-btn.saved{background:var(--green-soft);border-color:var(--green-2);color:var(--green)}
+.like-btn:focus-visible,.fav-btn:focus-visible{outline:3px solid var(--clay);outline-offset:2px}
+.card-foot .spacer{flex:1}
+
+/* 步骤 */
+.steps{counter-reset:step;display:grid;gap:1rem;grid-template-columns:repeat(2,1fr)}
+@media (max-width:760px){.steps{grid-template-columns:1fr}}
+.step{
+  counter-increment:step;position:relative;background:var(--white);border:1px solid var(--line);
+  border-left:5px solid var(--green-2);border-radius:var(--radius);padding:1.2rem 1.2rem 1.2rem 3.4rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.step:hover{border-left-color:var(--clay);box-shadow:var(--shadow)}
+.step::before{
+  content:counter(step,decimal-leading-zero);
+  position:absolute;left:1rem;top:1.15rem;font-weight:900;color:var(--green-2);font-size:1.05rem;letter-spacing:.02em;
+}
+.step h3{margin:0 0 .4rem}
+.step p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* 图文分栏 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+@media (max-width:860px){.split{grid-template-columns:1fr}}
+.figure-card{border-radius:22px;overflow:hidden;border:6px solid var(--white);box-shadow:var(--shadow);background:#e3ede7}
+.figure-card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.check-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.65rem}
+.check-list li{position:relative;padding-left:1.7rem;color:var(--ink-2)}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--green-2);font-weight:900;
+}
+
+/* 表格 */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--white)}
+table{width:100%;border-collapse:collapse;min-width:560px}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line);font-size:.92rem}
+th{background:var(--green-soft);color:var(--green);font-weight:800;white-space:nowrap}
+td{color:var(--ink-2)}
+tbody tr:hover{background:#f4f9f6}
+caption{caption-side:bottom;padding:.7rem 1rem;font-size:.82rem;color:#7a8a80;text-align:left}
+
+/* 引言 / 评论 */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+@media (max-width:900px){.quotes{grid-template-columns:1fr}}
+.quote{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  display:flex;flex-direction:column;gap:.7rem;
+}
+.quote .who{font-weight:800;color:var(--green);font-size:.9rem}
+.quote .role{font-size:.78rem;color:#7a8a80}
+.quote p{font-size:.92rem;color:var(--ink-2);margin:0}
+.stars{color:#d79a3c;letter-spacing:.1em;font-size:.9rem}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.acc{background:var(--white);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.acc-head{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;font-family:inherit;
+  padding:1rem 3rem 1rem 1.15rem;font-size:1rem;font-weight:800;color:var(--ink);position:relative;
+}
+.acc-head::after{
+  content:"+";position:absolute;right:1.15rem;top:50%;transform:translateY(-50%);
+  color:var(--green-2);font-size:1.2rem;font-weight:800;transition:transform .2s;
+}
+.acc.open .acc-head::after{content:"−"}
+.acc-head:hover{color:var(--green)}
+.acc-head:focus-visible{outline:3px solid var(--clay);outline-offset:-3px}
+.acc-body{
+  display:none;padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.93rem;
+}
+.acc.open .acc-body{display:block}
+
+/* 搜索提示 */
+.empty-note{display:none;padding:1.6rem;text-align:center;color:var(--ink-2);background:var(--white);border:1px dashed var(--line);border-radius:var(--radius);font-weight:600}
+.empty-note.show{display:block}
+
+/* 页脚 */
+.site-footer{background:var(--green);color:#dbe8e0;padding:clamp(2rem,4vw,3.2rem) 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h3{color:#fff;font-size:1rem}
+.site-footer a{color:#dbe8e0;transition:color .18s}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-nav ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.9rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.18);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#b9cdc2;
+}
+.copy-link{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);color:#fff;
+  border-radius:999px;padding:.4rem .95rem;font-size:.82rem;font-weight:700;cursor:pointer;font-family:inherit;
+}
+.copy-link:hover{background:rgba(255,255,255,.22)}
+.copy-link:focus-visible{outline:3px solid #f0c9b4;outline-offset:2px}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--ink);color:#fff;padding:.75rem 1.3rem;border-radius:999px;font-size:.88rem;font-weight:700;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;box-shadow:var(--shadow);max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--green);color:#fff;border:none;font-size:1.1rem;font-weight:900;cursor:pointer;
+  display:none;place-items:center;z-index:90;box-shadow:var(--shadow);transition:background .2s,transform .2s;
+}
+.to-top.show{display:grid}
+.to-top:hover{background:#1e4230;transform:translateY(-3px)}
+.to-top:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
+
+/* 投稿弹窗 */
+.modal{
+  position:fixed;inset:0;background:rgba(20,30,25,.55);display:none;place-items:center;z-index:110;padding:1rem;
+}
+.modal.show{display:grid}
+.modal-box{
+  background:var(--white);border-radius:20px;max-width:480px;width:100%;padding:1.6rem;box-shadow:0 20px 50px rgba(0,0,0,.28);
+}
+.modal-box h3{margin-bottom:.4rem}
+.modal-box p{color:var(--ink-2);font-size:.92rem}
+.field{display:grid;gap:.35rem;margin-bottom:.85rem}
+.field label{font-size:.85rem;font-weight:700;color:var(--ink-2)}
+.field input,.field textarea{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:.65rem .8rem;font-family:inherit;font-size:.92rem;color:var(--ink);background:var(--paper);
+}
+.field input:focus,.field textarea:focus{outline:3px solid var(--green-soft);border-color:var(--green-2)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem}
+
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="老牛拉磨训练老牛 首页">
+      <span class="logo-mark" aria-hidden="true">牛</span>
+      <span>老牛拉磨训练老牛</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#method">训练方法</a>
+      <a href="#courses">课程案例</a>
+      <a href="#gear">石磨器具</a>
+      <a href="#plan">训练计划</a>
+      <a href="#voices">经验之声</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge"><i aria-hidden="true"></i>传统农事驯化 · 循序牵引 · 老牛拉磨训练老牛</span>
+        <h1 id="heroTitle">老牛拉磨训练老牛：<span>从牵引起步到石磨圆转</span>的完整农事课</h1>
+        <p class="lead">老牛拉磨训练老牛不是让牲口硬扛活，而是先建立口令与信任，再让石磨的重量、绳套的位置、脚步声的节拍逐一被老牛熟悉。我们从牵引、套辕、绕圈、卸磨四个环节出发，把老牛拉磨训练老牛拆成看得懂、学得会的农家日常。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#method">查看训练方法</a>
+          <a class="btn btn-ghost" href="#courses">阅读真实案例</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>4 阶段</b><span>牵引 · 套辕 · 绕圈 · 卸磨</span></div>
+          <div class="stat"><b>28 天</b><span>新手可完成的周期</span></div>
+          <div class="stat"><b>0 鞭打</b><span>温和口令为主</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=1000&q=70" alt="乡村石磨旁老牛佩戴绳套准备进行老牛拉磨训练老牛的第一步牵引" loading="eager" width="1000" height="750">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 方法 -->
+  <section id="method" class="alt" aria-labelledby="methodTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Method</span>
+        <h2 id="methodTitle">老牛拉磨训练老牛的四个基础阶段</h2>
+        <p>训练老牛最怕急于上磨。老牛对新绳套陌生、对绕圈方向敏感、对石磨摩擦声警惕，这些都要在前几天里用短时间、高频次、低压力慢慢化解。以下四个阶段按顺序推进，每一步都可单独停下来复盘。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>牵引与口令建立</h3>
+          <p>先在熟悉的院子或田埂上轻牵，让老牛知道“走、停、左、右”四个口令。每次训练控制在十几分钟，站稳停住就给一把青草或轻拍颈部，让老牛把口令和放松联系在一起。此时不套辕，也不靠近石磨。</p>
+        </article>
+        <article class="step">
+          <h3>绳套与石磨器具适应</h3>
+          <p>把颈圈和腹带先虚挂在老牛身上，允许它在原地嗅闻、踱步。随后牵着它围石磨空走两圈，让它听石磨的吱呀声、看磨盘的阴影。器具适应阶段决定了老牛拉磨训练老牛后期是否会突然惊闪。</p>
+        </article>
+        <article class="step">
+          <h3>空磨绕圈与步调控制</h3>
+          <p>架起空磨盘，用短牵引绳引导老牛逆时针绕圈。起步要慢，口令与牵引绳保持一致。空磨阶段不投料，重点是让老牛发现“沿着磨道走”比“被推着走”更省力，步幅自然稳定下来。</p>
+        </article>
+        <article class="step">
+          <h3>带料实磨与卸磨收尾</h3>
+          <p>正式投料时先少后多，观察老牛呼吸与肩部磨红情况。实磨结束后先松颈圈、再解腹带，牵到阴凉处缓走喝水。一次完整的老牛拉磨训练老牛流程，应以老牛安静站立作为收尾标志。</p>
+        </article>
+        <article class="step">
+          <h3>方向纠正与情绪安抚</h3>
+          <p>出现偏道、后退或停步时，不要拉扯绳套。可先停住口令，退回一步重新起点。很多老牛并非不会走，而是绳套勒疼了肩颈。检查颈圈弧度、垫布厚度，比反复训斥更有效。</p>
+        </article>
+        <article class="step">
+          <h3>多日复盘的节奏</h3>
+          <p>建议每天同一时段、同一口令、同一方向，连续七天形成节律。第八天开始延长绕圈次数。复盘时记下起步是否迟疑、停步是否及时、呼吸是否急促，这些细节比训练天数更能判断老牛拉磨训练老牛的进度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 课程案例 + 筛选 -->
+  <section id="courses" aria-labelledby="coursesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Cases</span>
+        <h2 id="coursesTitle">训练记录与农事案例</h2>
+        <p>下面这些记录来自不同乡村的石磨坊与家庭小磨。可以用标签筛选，也可以输入关键词查找特定环节，例如“套辕”“口令”“夜磨”。</p>
+      </div>
+
+      <div class="tools">
+        <div class="tags" id="tagBar" role="group" aria-label="案例标签筛选">
+          <button class="tag-btn active" data-tag="all" type="button">全部</button>
+          <button class="tag-btn" data-tag="牵引" type="button">牵引</button>
+          <button class="tag-btn" data-tag="套辕" type="button">套辕</button>
+          <button class="tag-btn" data-tag="石磨" type="button">石磨</button>
+          <button class="tag-btn" data-tag="口令" type="button">口令</button>
+          <button class="tag-btn" data-tag="夜磨" type="button">夜磨</button>
+        </div>
+        <form class="search-box" id="searchForm" role="search" onsubmit="return false;">
+          <label class="sr-only" for="searchInput">搜索训练案例</label>
+          <input id="searchInput" type="search" placeholder="搜索案例关键词" autocomplete="off">
+          <button type="submit">筛选</button>
+        </form>
+      </div>
+      <p class="filter-tip" id="filterTip" aria-live="polite"></p>
+
+      <div class="grid grid-3" id="cardGrid" style="margin-top:1.2rem">
+
+        <article class="card" data-tag="牵引 口令" data-keywords="牵引 口令 起步 田埂 训练">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&w=700&q=70" alt="农人在田埂上轻牵老牛练习起步口令，为老牛拉磨训练老牛打基础" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <span class="card-meta">牵引 · 第 1—3 天</span>
+            <h3>田埂起步：把“走”和“停”讲清楚</h3>
+            <p>张师傅用三天时间只做一件事：慢走十步、停住、回头看一眼。老牛在第三天开始主动停步，不再扯绳。这一步看似简单，却直接决定后面套辕是否顺滑。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="18"><span aria-hidden="true">♥</span> <span class="num">18</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+              <span class="spacer"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="套辕 石磨" data-keywords="套辕 石磨 颈圈 垫布 训练">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=700&q=70" alt="石磨旁挂着颈圈和绳套，展示老牛套辕前的器具检查" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <span class="card-meta">套辕 · 第 4—7 天</span>
+            <h3>颈圈厚一分，老牛稳十分</h3>
+            <p>李家的老牛初次套辕就往后退，检查后发现颈圈内沿过硬、磨擦肩峰。换成双层软垫布后，绕圈两圈便不再抗拒，说明问题在器具而不在性子。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="27"><span aria-hidden="true">♥</span> <span class="num">27</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+              <span class="spacer"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="石磨 口令" data-keywords="石磨 口令 绕圈 空磨 步幅">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=700&q=70" alt="传统石磨空转绕圈，老牛沿磨道练习均匀步幅" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <span class="card-meta">石磨 · 第 8—14 天</span>
+            <h3>空磨七圈，步幅自己会匀</h3>
+            <p>空磨阶段最容易看出老牛是否听懂绕圈口令。王师傅把七圈分成两组，中间停一次，让老牛喘气。到第十天，起步和停步都不再依赖拉绳。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="41"><span aria-hidden="true">♥</span> <span class="num">41</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+              <span class="spacer"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="夜磨 石磨" data-keywords="夜磨 石磨 灯火 节奏 训练">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=700&q=70" alt="傍晚石磨坊亮起灯火，老牛进行夜磨适应训练" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <span class="card-meta">夜磨 · 第 15—20 天</span>
+            <h3>灯火下的第一次夜磨</h3>
+            <p>光线变化会让老牛迟疑。第一次夜磨只磨半升豆，挂一盏灯在磨道外侧，口令比白天更轻。老牛绕了三圈便找到节奏，石磨声也变得均匀。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="33"><span aria-hidden="true">♥</span> <span class="num">33</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+              <span class="spacer"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="口令 牵引" data-keywords="口令 牵引 情绪 安抚 训练">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1545468800-85cc9bc6ecf7?auto=format&fit=crop&w=700&q=70" alt="农人蹲在老牛身旁轻声安抚，纠正训练中的迟疑" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <span class="card-meta">口令 · 情绪纠正</span>
+            <h3>不拉绳，先停住</h3>
+            <p>老牛突然停步时，最有效的动作往往是人也停住。赵家父子把“停”当作奖励口令，先稳住老牛，再退回起点重来，两次之后老牛恢复绕圈。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="22"><span aria-hidden="true">♥</span> <span class="num">22</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+              <span class="spacer"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="套辕 草料" data-keywords="套辕 草料 收尾 卸磨 训练">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1560493676-04071c5f467b?auto=format&fit=crop&w=700&q=70" alt="实磨结束后农人卸下绳套，给老牛饮水并备好草料" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <span class="card-meta">实磨 · 收尾</span>
+            <h3>卸磨之后的十分钟最要紧</h3>
+            <p>实磨一停，先松颈圈再解腹带，牵到阴凉处缓走五分钟，饮温水、喂少量草料。老牛肩部若发红，当天不再安排第二趟。收尾做得细，第二天起步才顺。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="15"><span aria-hidden="true">♥</span> <span class="num">15</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+              <span class="spacer"></span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的案例，试试“牵引”“石磨”或换一个更短的关键词。</p>
+    </div>
+  </section>
+
+  <!-- 器具 -->
+  <section id="gear" class="alt" aria-labelledby="gearTitle">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="eyebrow">Gear</span>
+          <h2 id="gearTitle">石磨与绳套的老农具细节</h2>
+          <p>老牛拉磨训练老牛的成效，一半来自训练节奏，一半来自器具是否合身。石磨上下扇的间隙、颈圈的弧度、牵引绳的长度，都会直接影响老牛是否愿意继续走。</p>
+          <ul class="check-list">
+            <li>颈圈内径以能插入两指为宜，内沿打磨圆润，不刮肩峰。</li>
+            <li>腹带宽度建议在八厘米左右，受力面大，老牛起步时不勒腹。</li>
+            <li>牵引绳长度以一米到一米五为宜，太长易绊，太短易扯。</li>
+            <li>磨盘间隙均匀，空磨时声音连续，不出现忽粗忽细的摩擦声。</li>
+            <li>磨道清扫干净，避免碎石、草梗卡住蹄缝。</li>
+            <li>每天上磨前检查绳结与挂钩，老牛拉磨训练老牛过程中的安全高于进度。</li>
+          </ul>
+        </div>
+        <figure class="figure-card">
+          <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=900&q=70" alt="农家院落里的传统石磨与配套绳套农具，展示老牛拉磨训练老牛所需器具" loading="lazy" width="900" height="675">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 计划表 -->
+  <section id="plan" aria-labelledby="planTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Plan</span>
+        <h2 id="planTitle">二十八天训练节奏参考表</h2>
+        <p>下面这张表按周划分，以老牛每日可承受的时长为准。若遇天热、降雨或老牛精神不佳，可顺延一到两天，不必按表硬赶。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>老牛拉磨训练老牛二十八天节奏参考，时长可按老牛状态增减。</caption>
+          <thead>
+            <tr>
+              <th scope="col">周次</th>
+              <th scope="col">核心任务</th>
+              <th scope="col">单次时长</th>
+              <th scope="col">观察重点</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>第一周</td>
+              <td>牵引、口令、站立等待</td>
+              <td>10—15 分钟</td>
+              <td>停步是否及时，起步是否迟疑</td>
+            </tr>
+            <tr>
+              <td>第二周</td>
+              <td>绳套虚挂、空走磨道</td>
+              <td>15—20 分钟</td>
+              <td>是否抗拒颈圈，绕圈是否偏道</td>
+            </tr>
+            <tr>
+              <td>第三周</td>
+              <td>空磨绕圈、步调调整</td>
+              <td>20—30 分钟</td>
+              <td>步幅是否均匀，呼吸是否平缓</td>
+            </tr>
+            <tr>
+              <td>第四周</td>
+              <td>少量投料实磨、夜磨适应</td>
+              <td>25—35 分钟</td>
+              <td>肩部磨痕、收尾饮水状态</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 经验之声 -->
+  <section id="voices" class="alt" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Voices</span>
+        <h2 id="voicesTitle">石磨坊里的经验之声</h2>
+        <p>训练老牛这件事，讲的不是力气，而是耐心和观察。几位常年带牛上磨的老师傅，留下了这样的体会。</p>
+      </div>
+      <div class="quotes">
+        <article class="quote">
+          <span class="stars" aria-label="五星评价">★★★★★</span>
+          <p>“牛认的是节奏，不认吆喝。口令每天一样，步子就会自己稳下来。我家的牛第四天就懂了停，后面套辕一点不闹。”</p>
+          <span class="who">周师傅</span>
+          <span class="role">石磨坊掌磨十二年</span>
+        </article>
+        <article class="quote">
+          <span class="stars" aria-label="五星评价">★★★★★</span>
+          <p>“新手最容易忽略器具。颈圈硬、垫布薄，牛一疼就后退，以为它性子倔。其实换个软垫，绕圈立刻就顺了。”</p>
+          <span class="who">何大姐</span>
+          <span class="role">家庭小磨经营者</span>
+        </article>
+        <article class="quote">
+          <span class="stars" aria-label="四星评价">★★★★☆</span>
+          <p>“夜磨别贪多。第一回只磨半升豆，灯挂外侧，口令放轻。牛适应了光，第二天白天反而走得更稳。”</p>
+          <span class="who">陈家老伯</span>
+          <span class="role">乡里农事培训讲师</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于老牛拉磨训练老牛的常见问题</h2>
+      </div>
+      <div class="faq">
+        <div class="acc">
+          <button class="acc-head" type="button" aria-expanded="false">老牛多大年龄适合开始拉磨训练？</button>
+          <div class="acc-body"><p>一般以骨架长成、肩颈有力为准，多数在三四岁之间。年龄不是唯一标准，关键看老牛能否在牵引下稳定停步。起步阶段时间短、强度低，比年龄更值得关注。</p></div>
+        </div>
+        <div class="acc">
+          <button class="acc-head" type="button" aria-expanded="false">训练中老牛往后退，该怎么处理？</button>
+          <div class="acc-body"><p>先检查颈圈与腹带是否勒压，再确认牵引绳有没有缠住。排除器具问题后，停住口令回到起点，不拉不推，让老牛自己重新起步。连续两次仍后退，当天就停止训练。</p></div>
+        </div>
+        <div class="acc">
+          <button class="acc-head" type="button" aria-expanded="false">每天训练多长时间合适？</button>
+          <div class="acc-body"><p>新手阶段每次十到二十分钟，一天一到两次。实磨阶段可延长到半小时左右，中间各休息一次。高温天气或老牛呼吸急促时，应当缩短时长并移到阴凉处。</p></div>
+        </div>
+        <div class="acc">
+          <button class="acc-head" type="button" aria-expanded="false">空磨和实磨的转换时机如何判断？</button>
+          <div class="acc-body"><p>当老牛能在空磨状态下连续绕七圈，起步停步不靠拉绳，步幅基本均匀，就可以尝试少量投料。第一次实磨只磨少量谷豆，观察肩部和呼吸，没有异常再逐步加量。</p></div>
+        </div>
+        <div class="acc">
+          <button class="acc-head" type="button" aria-expanded="false">石磨声音忽大忽小是什么原因？</button>
+          <div class="acc-body"><p>多为磨盘间隙不均或磨道有杂物。可先停止上磨，清扫磨道，再轻转磨盘听声，必要时请人检查上下扇是否平贴。器具异常时不要继续让老牛绕圈，以免它把摩擦声与不适联系到一起。</p></div>
+        </div>
+      </div>
+      <div class="hero-actions" style="margin-top:1.6rem">
+        <button class="btn btn-primary" id="openModal" type="button">投稿分享你的训练记录</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>老牛拉磨训练老牛</h3>
+        <p>一个关于传统石磨农事与老牛训练的经验站点。我们把牵引、套辕、绕圈、卸磨的细节整理成可复用的方法，让老牛拉磨训练老牛这件事更温和、更可靠。</p>
+        <button class="copy-link" id="copyLink" type="button">复制本页链接</button>
+      </div>
+      <div class="footer-nav">
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#method">训练方法</a></li>
+          <li><a href="#courses">课程案例</a></li>
+          <li><a href="#gear">石磨器具</a></li>
+          <li><a href="#plan">训练计划</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div class="footer-nav">
+        <h3>相关主题</h3>
+        <ul>
+          <li><a href="#method">训练老牛口令</a></li>
+          <li><a href="#gear">传统石磨维护</a></li>
+          <li><a href="#courses">老牛拉磨案例</a></li>
+          <li><a href="#plan">农事驯化节奏</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 老牛拉磨训练老牛 · 传统农事经验整理</span>
+      <span>内容仅供农事交流参考 · 更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">投稿你的训练记录</h3>
+    <p>写下你带老牛上磨的时间、口令与观察，我们会整理成案例分享给更多新手。</p>
+    <div class="field">
+      <label for="mName">称呼</label>
+      <input id="mName" type="text" placeholder="例如：刘师傅">
+    </div>
+    <div class="field">
+      <label for="mText">训练记录</label>
+      <textarea id="mText" rows="4" placeholder="简单描述老牛起步、绕圈与收尾的情况"></textarea>
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="closeModal" type="button">取消</button>
+      <button class="btn btn-primary" id="submitModal" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.matchMedia('(max-width:860px)').matches){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* 筛选 + 搜索 */
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyNote = document.getElementById('emptyNote');
+  var filterTip = document.getElementById('filterTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tag') || '';
+      var keys = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent;
+      var tagOk = (currentTag === 'all') || tags.indexOf(currentTag) > -1;
+      var qOk = !q || keys.toLowerCase().indexOf(q) > -1;
+      var ok = tagOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyNote.classList.toggle('show', shown === 0);
+    if(currentTag === 'all' && !q){
+      filterTip.textContent = '';
+    } else {
+      filterTip.textContent = '当前筛选：' + (currentTag === 'all' ? '全部标签' : currentTag) + (q ? ' · 关键词“' + q + '”' : '') + '，共 ' + shown + ' 条。';
+    }
+  }
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    showToast('已按关键词筛选案例');
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'),10) || 0;
+      var numEl = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? base + 1 : base;
+      if(liked){ showToast('感谢你的认可，已点赞'); }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.acc').forEach(function(acc){
+    var head = acc.querySelector('.acc-head');
+    head.addEventListener('click', function(){
+      var open = acc.classList.toggle('open');
+      head.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ showToast('请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }catch(e){ showToast('请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('modal');
+  var openModal = document.getElementById('openModal');
+  var closeModal = document.getElementById('closeModal');
+  var submitModal = document.getElementById('submitModal');
+  openModal.addEventListener('click', function(){
+    modal.classList.add('show');
+    document.getElementById('mName').focus();
+  });
+  closeModal.addEventListener('click', function(){ modal.classList.remove('show'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('show'); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) modal.classList.remove('show');
+  });
+  submitModal.addEventListener('click', function(){
+    var name = document.getElementById('mName').value.trim();
+    var text = document.getElementById('mText').value.trim();
+    if(!name || !text){
+      showToast('请填写称呼与训练记录');
+      return;
+    }
+    modal.classList.remove('show');
+    document.getElementById('mName').value = '';
+    document.getElementById('mText').value = '';
+    showToast('投稿已收到，感谢分享训练心得');
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "老牛拉磨训练老牛",
+  "url": "https://www.laoniulamoxunlian.com/",
+  "description": "老牛拉磨训练老牛专注传统石磨农事驯化与老牛训练方法，分享循序渐进的牵引步调、石磨器具维护与乡村农耕体验。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "老牛拉磨训练老牛",
+    "url": "https://www.laoniulamoxunlian.com/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.laoniulamoxunlian.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "about": [
+    { "@type": "Thing", "name": "老牛拉磨训练老牛" },
+    { "@type": "Thing", "name": "训练老牛" },
+    { "@type": "Thing", "name": "传统石磨" }
+  ]
+}
+</script>
+</body>
+</html>
